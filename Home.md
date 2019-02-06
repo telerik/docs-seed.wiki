@@ -1,1 +1,7 @@
-Welcome to the docs-seed wiki!
+Welcome to the **docs-seed** wiki!
+
+Check the following from the repo's README:
+
+- [Local Setup :computer:](https://github.com/telerik/docs-seed#local-setup)
+- [Troubleshooting :hankey:](https://github.com/telerik/docs-seed#troubleshooting)
+- [Extra Features :moneybag:](https://github.com/telerik/docs-seed#extra-features)
