@@ -5,3 +5,4 @@ Check the following from the repo's README:
 - [Local Setup :computer:](https://github.com/telerik/docs-seed#local-setup)
 - [Troubleshooting :hankey:](https://github.com/telerik/docs-seed#troubleshooting)
 - [Extra Features :moneybag:](https://github.com/telerik/docs-seed#extra-features)
+- [Contributors' Cheatsheet :mage_man:](https://github.com/telerik/docs-seed/wiki/Contributors-cheatsheet)
