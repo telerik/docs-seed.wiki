@@ -43,7 +43,7 @@ This is a quick summary of the main structure of this repository.
  
 # Offline documentation
 
-* repository - 
+* repository - https://github.com/telerik/offline-docs 
 * Build location - bpcvsx01:8080/view/PDF 
 * [Document Processing Library](https://www.telerik.com/document-processing-libraries) and [AngleSharp](https://anglesharp.github.io/) used to generate PDF from the generated .html files from the docs builds
  
