@@ -8,7 +8,7 @@
 
 # What is the CTA panel?
 
-The Call to Action panels are small portions of HTML on the page with the purpose of engaging new clients to go and start a Trial.
+The Call to Action panels are small portions of HTML on the page with the purpose of engaging new clients to go and start a Trial. For more technical details, you can check the description in https://github.com/telerik/docs-seed/issues/116
 
 # How to Enable CTA panel?
 
