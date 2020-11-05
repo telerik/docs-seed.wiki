@@ -1,3 +1,11 @@
+# Table of Content
+
+- [What is the CTA panel?](#what-is-the-cta-panel-)
+- [How to Enable CTA panel?](#how-to-enable-cta-panel-)
+- [How to Change CTA panel Avatar and Text?](#how-to-change-cta-panel-avatar-and-text-)
+- [How to Change CTA panel position?](#how-to-change-cta-panel-position-)
+- [How to Disable CTA panels?](#how-to-disable-cta-panels-)
+
 # What is the CTA panel?
 
 The Call to Action panels are small portions of HTML on the page with the purpose of engaging new clients to go and start a Trial.
