@@ -50,19 +50,37 @@ In case the position of the default panel is wrong or could be placed better, yo
 
 >Note: the `if` is needed only for cases where you want to hide all CTA panels, automatic and manual, when the has_cta_panels is not set to true
 
-1) **Main CTA:** 
+* **Introduction CTA:** 
 
 ```
 {% if site.has_cta_panels == true %}
-{% include cta-panel-main.html %}
+{% include cta-panel-introduction.html %}
 {% endif %}
 ```
 
-2) **Rest CTA:** 
+* **Overview CTA:** `Note: If the control name does not appear in the CTA make sure to add CTAControlName field in the page config`
+
+```
+---
+title: Overview
+page_title: Overview | AutoComplete JSP Tag
+description: "Get started with the AutoComplete JSP tag in Kendo UI."
+slug: overview_autocomplete_uiforjsp
+position: 1
+CTAControlName: AutoComplete
+---
+
+
+{% if site.has_cta_panels == true %}
+{% include cta-panel-overview.html %}
+{% endif %}
+```
+
+* **Rest CTA:** 
 
 ```
 {% if site.has_cta_panels == true %}
-{% include cta-panel-rest-of-pages.html %}
+{% include cta-panel-small.html %}
 {% endif %}
 ```
 
