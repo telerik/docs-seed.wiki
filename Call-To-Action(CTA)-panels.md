@@ -60,7 +60,7 @@ In case the position of the default panel is wrong or could be placed better, yo
 {% endif %}
 ```
 
-* **Overview CTA:** `Note: If the control name does not appear in the CTA make sure to add CTAControlName field in the page config`
+* **Overview CTA:** `Note: Make sure to add CTAControlName field in the page config set to the exact name of the control that will show up in the Overview CTA panel`
 
 ```
 ---
