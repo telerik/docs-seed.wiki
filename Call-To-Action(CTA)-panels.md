@@ -97,16 +97,40 @@ The only thing you need to do is either remove `has_cta_panels` from your _confi
 
 ## Troubleshooting
 
-#### The CTA panel in the Introduction is positioned incorrectly or missing
+### The CTA panel in the Introduction is positioned incorrectly or missing
 
 Add the Introduction CTA panel manually:  [Introduction CTA](#introduction-cta)
 
-#### The Overview CTA is positioned incorrectly, missing or the name of the control is incorrect
+### The Overview CTA is positioned incorrectly, missing or the name of the control is incorrect
 
 >Note: Make sure to add the CTAControlName field in the page configuration
 
 Add the Overview CTA panel manually:  [Overview CTA](#overview-cta)
 
-#### Overview CTA or Introduction CTA appears instead of Rest of Pages CTA
+### Overview CTA or Introduction CTA appears instead of Rest of Pages CTA
 
 Add the Rest of Pages CTA panel manually:  [Rest CTA](#rest-cta)
+
+### Overview CTA panel appears in pages inside subfolders of the control/component folder
+
+>Note: Better ping an owner of the docs-seed repo. 
+
+By default all `overview.md` inside `controls` folder are considered as overview articles. An exception for the particular suite can be made in the [_data/cta_panels_data.yml](https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml) file by adding a specific overview regex pattern. 
+
+For example: 
+
+https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml#L12
+
+### Overview CTA panel does not appear for any of the control/component pages
+
+
+>Note: Better ping an owner of the docs-seed repo. 
+
+By default all `overview.md` inside `controls` folder are considered as overview articles. An exception for the particular suite can be made in the [_data/cta_panels_data.yml](https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml) file by adding a specific overview regex pattern. 
+
+For example:
+
+https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml#L70
+
+https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml#L18
+
