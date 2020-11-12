@@ -29,7 +29,7 @@ Voila, you have automatic CTA panels now :)
 
 # How to Change CTA panel Avatar and Text?
 
-The text and avatar are controlled by the data in this repository, the [_data/support_products.yml](https://github.com/telerik/docs-seed/blob/master/_data/support_products.yml) file.
+The text and avatar are controlled by the data in this repository, the [_data/cta_panels_data.yml](https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml) file.
 
 >**Important**: If you do not have permissions to submit a Pull Request with the updated content and avatar, share new content in the `DevTools Team>Docs-seed` channel in MicrosoftTeams
 
