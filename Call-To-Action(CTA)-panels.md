@@ -5,6 +5,7 @@
 - [How to _Change_ CTA panel **Avatar** and **Text**?](#how-to-change-cta-panel-avatar-and-text)
 - [How to _Change_ CTA panel **position**?](#how-to-change-cta-panel-position)
 - [How to **Disable** CTA panels?](#how-to-disable-cta-panels)
+- [Troubleshooting](#troubleshooting)
 
 # What is the CTA panel?
 
@@ -46,13 +47,13 @@ cta_panels_data:
 ```
 
 
-# How to Change CTA panel position?
+## How to Change CTA panel position?
 
 In case the position of the default panel is wrong or could be placed better, you can add the following code inside the .md file in question: 
 
 >Note: the `if` is needed only for cases where you want to hide all CTA panels, automatic and manual, when the has_cta_panels is not set to true
 
-* **Introduction CTA:** 
+##### Introduction CTA:
 
 ```
 {% if site.has_cta_panels == true %}
@@ -60,7 +61,7 @@ In case the position of the default panel is wrong or could be placed better, yo
 {% endif %}
 ```
 
-* **Overview CTA:** `Note: Make sure to add CTAControlName field in the page config set to the exact name of the control that will show up in the Overview CTA panel`
+##### Overview CTA: `Note: Make sure to add CTAControlName field in the page config set to the exact name of the control that will show up in the Overview CTA panel`
 
 ```
 ---
@@ -78,7 +79,7 @@ CTAControlName: AutoComplete
 {% endif %}
 ```
 
-* **Rest CTA:** 
+##### Rest CTA:
 
 ```
 {% if site.has_cta_panels == true %}
@@ -86,8 +87,15 @@ CTAControlName: AutoComplete
 {% endif %}
 ```
 
-# How to Disable CTA panels? 
+## How to Disable CTA panels? 
 
 The only thing you need to do is either remove `has_cta_panels` from your _config.yml file or set it to `false`
 
 >Note: If you _did not_ wrap the manually added `{% include <cta-panel-path.html> %}` inside `if` conditions, you need to go and remove all such instances manually
+
+## Troubleshooting
+
+#### The CTA panel in the Introduction is not positioned correctly or missing
+
+Add the CTA panel manually:  [Introduction CTA](#introduction-cta)
+
