@@ -49,9 +49,7 @@ cta_panels_data:
 
 ## How to Change CTA panel position?
 
-In case the position of the default panel is wrong or could be placed better, you can add the following code inside the .md file in question: 
-
->Note: the `if` is needed only for cases where you want to hide all CTA panels, automatic and manual, when the has_cta_panels is not set to true
+In case the position of the default panel is wrong or could be placed better, you can add the following code inside the .md file in question at the position the CTA panel should be rendered: 
 
 ##### Introduction CTA
 
@@ -88,6 +86,8 @@ CTAControlName: AutoComplete
 {% include cta-panel-small.html %}
 {% endif %}
 ```
+
+>Note: the `if-else` liquid statement is needed only for cases where you want to hide all CTA panels, automatic and manual when the has_cta_panels is not set to true. 
 
 ## How to Disable CTA panels? 
 
