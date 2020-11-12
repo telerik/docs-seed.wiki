@@ -1,4 +1,4 @@
-# Table of Content
+#### Table of Content
 
 - [What is the CTA panel?](#what-is-the-cta-panel)
 - [How to **Enable** CTA panel?](#how-to-enable-cta-panel)
@@ -7,13 +7,15 @@
 - [How to **Disable** CTA panels?](#how-to-disable-cta-panels)
 - [Troubleshooting](#troubleshooting)
 
-# What is the CTA panel?
+## What is the CTA panel?
 
 The Call to Action panels are small portions of HTML on the page with the purpose of engaging new clients to go and start a Trial.
 
+The CTA panel for introduction and overview articles is positioned automatically before the first non-paragraph element after the first heading (`# Heading`). Or, if a paragraph is not found after the heading - it will be position directly after the heading. 
+
 >Note: Make sure that in introduction articles you need to remove the Download button. 
 
-# How to Enable CTA panel?
+## How to Enable CTA panel?
 
 To enable the automatic rendering of CTA panels, you need to:
 
@@ -27,7 +29,7 @@ Then, you just need to:
 
 Voila, you have automatic CTA panels now :) 
 
-# How to Change CTA panel Avatar and Text?
+## How to Change CTA panel Avatar and Text?
 
 The text and avatar are controlled by the data in this repository, the [_data/cta_panels_data.yml](https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml) file.
 
@@ -103,9 +105,11 @@ Add the Introduction CTA panel manually:  [Introduction CTA](#introduction-cta)
 
 ### The Overview CTA is positioned incorrectly, missing or the name of the control is incorrect
 
->Note: Make sure to add the CTAControlName field in the page configuration
+Add the Introduction CTA panel manually:  [Introduction CTA](#introduction-cta)
 
-Add the Overview CTA panel manually:  [Overview CTA](#overview-cta)
+### The Overview or Introduction CTA is positioned before the first heading of the page. 
+
+Make sure that the first heading is `<h1>` by checking the MD of the page and fixing the heading - `## Heading` to `# Heading`.
 
 ### Overview CTA or Introduction CTA appears instead of Rest of Pages CTA
 
