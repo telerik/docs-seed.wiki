@@ -53,7 +53,7 @@ In case the position of the default panel is wrong or could be placed better, yo
 
 >Note: the `if` is needed only for cases where you want to hide all CTA panels, automatic and manual, when the has_cta_panels is not set to true
 
-##### Introduction CTA:
+##### Introduction CTA
 
 ```
 {% if site.has_cta_panels == true %}
@@ -61,7 +61,9 @@ In case the position of the default panel is wrong or could be placed better, yo
 {% endif %}
 ```
 
-##### Overview CTA: `Note: Make sure to add CTAControlName field in the page config set to the exact name of the control that will show up in the Overview CTA panel`
+##### Overview CTA 
+
+`Note: Make sure to add CTAControlName field in the page config set to the exact name of the control that will show up in the Overview CTA panel`
 
 ```
 ---
@@ -79,7 +81,7 @@ CTAControlName: AutoComplete
 {% endif %}
 ```
 
-##### Rest CTA:
+##### Rest CTA
 
 ```
 {% if site.has_cta_panels == true %}
@@ -95,7 +97,16 @@ The only thing you need to do is either remove `has_cta_panels` from your _confi
 
 ## Troubleshooting
 
-#### The CTA panel in the Introduction is not positioned correctly or missing
+#### The CTA panel in the Introduction is positioned incorrectly or missing
 
-Add the CTA panel manually:  [Introduction CTA](#introduction-cta)
+Add the Introduction CTA panel manually:  [Introduction CTA](#introduction-cta)
 
+#### The Overview CTA is positioned incorrectly, missing or the name of the control is incorrect
+
+>Note: Make sure to add the CTAControlName field in the page configuration
+
+Add the Overview CTA panel manually:  [Overview CTA](#overview-cta)
+
+#### Overview CTA or Introduction CTA appears instead of Rest of Pages CTA
+
+Add the Rest of Pages CTA panel manually:  [Rest CTA](#rest-cta)
