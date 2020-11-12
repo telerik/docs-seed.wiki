@@ -123,7 +123,6 @@ https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml#L12
 
 ### Overview CTA panel does not appear for any of the control/component pages
 
-
 >Note: Better ping an owner of the docs-seed repo. 
 
 By default all `overview.md` inside `controls` folder are considered as overview articles. An exception for the particular suite can be made in the [_data/cta_panels_data.yml](https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml) file by adding a specific overview regex pattern. 
@@ -133,4 +132,14 @@ For example:
 https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml#L70
 
 https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml#L18
+
+### The CTA panels are rendered, but there is no icon, the links are incorrect and the text is incorrect
+
+>Note: Better ping an owner of the docs-seed repo.
+
+1. Check the _config.yml file and search for product field. e.g., https://github.com/telerik/xamarin-forms-docs/blob/master/_config.yml#L626
+2. Check for other occurrences of product field with a different value. e.g., https://github.com/telerik/xamarin-forms-docs/blob/master/_config.yml#L639
+3. Create a map in the [_data/cta_panels_data.yml](https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml) file with the values of the product field to match the suite name. Like so: https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml#L108
+
+
 
