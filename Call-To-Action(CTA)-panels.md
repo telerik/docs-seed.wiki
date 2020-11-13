@@ -64,7 +64,8 @@ In case the position of the default panel is wrong or could be placed better, yo
 ##### Overview CTA 
 
 ```diff
-!Note: Make sure to add CTAControlName field in the page config set to the exact name of the control that will show up in the Overview CTA panel
+!Note: Make sure to add CTAControlName field in the page config set 
+!      to the exact name of the control that will show up in the Overview CTA panel
 ```
 
 ```
