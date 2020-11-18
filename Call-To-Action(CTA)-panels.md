@@ -61,6 +61,14 @@ In case the position of the default panel is wrong or could be placed better, yo
 {% endif %}
 ```
 
+>Note: For **TestStudio** you need to use `cta-panel-teststudio-introduction.html` instead
+
+```
+{% if site.has_cta_panels == true %}
+{% include cta-panel-teststudio-introduction.html %}
+{% endif %}
+```
+
 ##### Overview CTA 
 
 ```diff
@@ -84,6 +92,14 @@ CTAControlName: AutoComplete
 {% endif %}
 ```
 
+>Note: For **TestStudio** you need to use `cta-panel-teststudio-overview.html` *without* setting `CTAControlName` 
+
+```
+{% if site.has_cta_panels == true %}
+{% include cta-panel-teststudio-overview.html %}
+{% endif %}
+```
+
 ##### Rest CTA
 
 ```
@@ -91,6 +107,15 @@ CTAControlName: AutoComplete
 {% include cta-panel-small.html %}
 {% endif %}
 ```
+
+>Note: For **TestStudio** you need to use `cta-panel-teststudio-small.html` instead 
+
+```
+{% if site.has_cta_panels == true %}
+{% include cta-panel-teststudio-small.html %}
+{% endif %}
+```
+
 
 >Note: the `if-else` liquid statement is needed only for cases where you want to hide all CTA panels, automatic and manual when the has_cta_panels is not set to true. 
 
