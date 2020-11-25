@@ -173,5 +173,16 @@ https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml#L18
 2. Check for other occurrences of `product` field with a different value. e.g., https://github.com/telerik/xamarin-forms-docs/blob/master/_config.yml#L639
 3. Create a map in the [_data/cta_panels_data.yml](https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml) file with the values of the `product` field to match the suite name. Like so: https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml#L108
 
+### The Offline PDF generation build fails due to the CTA panels
+
+You should disable the CTA panels for the Offline PDF documentation:
+1. Include a `_pdf.yml` file in the same level as `_config.yml`
+2. Disable the CTA panels by adding the following config:
+    ````
+    #Disable CTA panels for PDF
+    has_cta_panels: false
+    ````
+3. Change the build so that the new config file is added for the PDF documentation: `bundle exec jekyll build --config=_config.yml,_pdf.yml`
+
 
 
