@@ -182,7 +182,8 @@ You should disable the CTA panels for the Offline PDF documentation:
     #Disable CTA panels for PDF
     has_cta_panels: false
     ````
-3. Change the build so that the new config file is added for the PDF documentation: `bundle exec jekyll build --config=_config.yml,_pdf.yml`
+3. Change the build so that the new config file is added for the PDF documentation: 
+    `bundle exec jekyll build --config=_config.yml,_pdf.yml`
 
 
 
