@@ -176,6 +176,9 @@ https://github.com/telerik/docs-seed/blob/master/_data/cta_panels_data.yml#L18
 ### The Offline PDF generation build fails due to the CTA panels
 
 You should disable the CTA panels for the Offline PDF documentation:
+
+> If there is already a `_pdf.yml` file in the documentation just do step 2.
+
 1. Include a `_pdf.yml` file in the same level as `_config.yml`
 2. Disable the CTA panels by adding the following config:
     ````
