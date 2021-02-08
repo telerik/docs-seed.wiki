@@ -1,3 +1,25 @@
+**WIP**
+
 This wiki aims to document processes and workflows related to docs-seed tasks. 
 
-## 
+## Logging tasks
+
+Tasks are logged as bugs or features in the repo's [Issues sections](https://github.com/telerik/docs-seed/issues) by following the specific templates.
+
+According to the specific task - labels should be also added. 
+
+## Labels
+
+The description of all labels is available here: https://github.com/telerik/docs-seed/labels. 
+
+### Defining severity of a task
+
+The severity is define by the labels **sev: low**, **sev: medium** and **sev: high**. 
+
+### Estimating a task 
+
+Estimation can be set only by the repo's owners. And they are defined by the labels **est: low**, **est: medium** and **est: high**. 
+
+If there is a logged task and there is no estimation shortly after being logged make sure to directly message an owner.
+
+### Setting Priority
