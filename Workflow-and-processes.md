@@ -6,6 +6,8 @@ Tasks are logged as bugs or features in the repo's [Issues sections](https://git
 
 According to the specific task - labels should be also added. 
 
+Tasks are added to the [Docs-Seed project](https://github.com/telerik/docs-seed/projects/1) during the release planning. See [Project section](#Docs-Seed-project) 
+
 ## Labels
 
 The description of all labels is available here: https://github.com/telerik/docs-seed/labels.
@@ -23,5 +25,7 @@ If there is a logged task and there is no estimation shortly after being logged 
 ### Special tags
 
 * **high priority** - this tag sets the highest priority and aims to show importance over other tasks. This tag can be added by the management team or on behalf of the management team.
+
+## Docs-Seed project
 
 
