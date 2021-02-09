@@ -14,7 +14,7 @@ The description of all labels is available here: https://github.com/telerik/docs
 
 ### Defining severity of a task
 
-The severity is define by the labels **sev: low**, **sev: medium** and **sev: high**. 
+The severity is define by the labels **sev: low**, **sev: medium** and **sev: high**.  
 
 ### Estimating a task 
 
@@ -22,4 +22,8 @@ Estimation can be set only by the repo's owners. And they are defined by the lab
 
 If there is a logged task and there is no estimation shortly after being logged make sure to directly message an owner.
 
-### Setting Priority
+### Special tags
+
+* **high priority** - this tag sets the highest priority and aims to show importance over other tags. This tag can be added by the management team or on behalf of the management team.
+
+
