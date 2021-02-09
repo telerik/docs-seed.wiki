@@ -8,11 +8,11 @@ According to the specific task - labels should be also added.
 
 ## Labels
 
-The description of all labels is available here: https://github.com/telerik/docs-seed/labels. 
+The description of all labels is available here: https://github.com/telerik/docs-seed/labels.
 
 ### Defining severity of a task
 
-The severity is define by the labels **sev: low**, **sev: medium** and **sev: high**.  
+The severity is define by the labels **sev: low**, **sev: medium** and **sev: high**. According to [their description](https://github.com/telerik/docs-seed/labels). 
 
 ### Estimating a task 
 
