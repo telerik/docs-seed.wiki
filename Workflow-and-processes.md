@@ -24,6 +24,6 @@ If there is a logged task and there is no estimation shortly after being logged 
 
 ### Special tags
 
-* **high priority** - this tag sets the highest priority and aims to show importance over other tags. This tag can be added by the management team or on behalf of the management team.
+* **high priority** - this tag sets the highest priority and aims to show importance over other tasks. This tag can be added by the management team or on behalf of the management team.
 
 
