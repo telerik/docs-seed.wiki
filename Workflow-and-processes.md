@@ -30,7 +30,7 @@ If there is a logged task and there is no estimation shortly after being logged 
 
 The [Docs-Seed project](https://github.com/telerik/docs-seed/projects/1) aims to show visibility over currently planned tasks and their progress. 
 
-* **Parking lot** - Tasks that should be added in the next release cycle.
+* **Parking lot** - Tasks considered for the next release cycle.
 * **{Release Cycle}** (e.g., R2 2021) - tasks that are added to the current release cycle.
 * **In Progress** - tasks in progress for the current release. 
 * **Done** - tasks done for the current release.
