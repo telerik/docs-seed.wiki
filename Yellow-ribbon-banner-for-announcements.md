@@ -1,6 +1,6 @@
 # Announcements Banner
 
-The announcements banner (a.k.a. Yellow Ribbon, Ribbon banner, Webinar banner, etc.) is now centralized and fetched from t.com and it is configured by the PMs. It will be enabled automatically when one is enabled by the PM of the specific product. 
+The announcements banner (a.k.a. Yellow Ribbon, Ribbon banner, Webinar banner, etc.) is now centralized and fetched from t.com and it is configured by the PMKs. It will be enabled automatically when one is enabled by the PMK of the specific product. 
 
 ## Specifics 
 
