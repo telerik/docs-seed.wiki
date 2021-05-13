@@ -8,7 +8,7 @@ The HTML and CSS is fetched from a centralized location and proxied via `docs.te
 
 The banner will be shown only on first interaction with the page (e.g. mouse move). 
 
-The banner for the documentation sites features a close button that once clicked hides the banner until a new banner is set up by the PM. 
+The banner for the documentation sites features a close button that once clicked hides the banner until a new banner is set up by the PMK. 
 
 > Note that the banner is expected to be a popup and to hide part of the page/site. This is to avoid page-speed-score drop. Plus, that way the awareness of the banner is raised and it has a close button to be hidden for better UX.  
 
