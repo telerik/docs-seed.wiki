@@ -46,4 +46,9 @@ This is a quick summary of the main structure of this repository.
 * repository - https://github.com/telerik/offline-docs 
 * Build location - bpcvsx01:8080/view/PDF 
 * [Document Processing Library](https://www.telerik.com/document-processing-libraries) and [AngleSharp](https://anglesharp.github.io/) used to generate PDF from the generated .html files from the docs builds
+
+# Docker
+
+* Docker image location - https://hub.docker.com/r/progressdocs/docs-seed
+* Docker config file - https://github.com/telerik/docs-seed/blob/master/Dockerfile
  
