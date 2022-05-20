@@ -1,7 +1,5 @@
 Welcome to the **docs-seed** wiki!
 
-Check the following from the repo's README:
-
 1. [Home](./Home)
 1. [Handling Redirects](./Handling-Redirects)
 1. [Markdown Syntax](./Markdown-Syntax)
