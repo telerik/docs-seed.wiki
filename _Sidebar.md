@@ -1,5 +1,5 @@
 1. [Home](./Home)
-1. [Handling Redirects](https://github.com/telerik/docs-seed/wiki/Handling-Redirects)
+1. [Handling Redirects](./Handling-Redirects)
 1. [Markdown Syntax](./Markdown-Syntax)
    * [Basics](./Markdown-Syntax#basics)
    * [Custom Syntax—Alerts](./Markdown-Syntax#alerts)
