@@ -1,10 +1,10 @@
-Here you can find some tips about nesting elements in lists with __Markdown__.
+This article provides some tips and tricks about nesting elements in lists by using Markdown.
 
 ## Nesting Lists
 
-Basically, to nest an element inside a list item via __Markdown__, you should use indentation.
+Basically, to nest an element inside a list item, use indentation.
 
-##### Example 1: Nesting unordered lists.
+##### Example 1: Nesting unordered lists
 
 ---
 
@@ -13,7 +13,7 @@ Basically, to nest an element inside a list item via __Markdown__, you should us
 		* Second list item.
 	* Root item.
 	
-*Result:*
+**Result**
 
 * Unordered list:
 	* Nested unordered list;
@@ -31,7 +31,7 @@ Basically, to nest an element inside a list item via __Markdown__, you should us
 		1. Second list item.
 	1. Root item.
 	
-*Result:*
+**Result**
 
 1. Ordered list:
 	1. Nested ordered list;
@@ -42,7 +42,7 @@ Basically, to nest an element inside a list item via __Markdown__, you should us
 
 ## Nesting Images
 
-It is important to note that the images are inline elements, and adding them only with one carriage return will add them in the same list item. If you need to add image as if it is nested, add one more new line (i.e., create a new paragraph inside the list item). 
+Note that the images are inline elements and adding them only with one carriage return will add them to the same list item. To add an image as if it is nested, add one more empty line (that is, create a new paragraph inside the list item). 
 
 ---
 
@@ -55,7 +55,7 @@ It is important to note that the images are inline elements, and adding them onl
 		![Image Description](./images/html5-logo.png)
 	* Additional list item.
 
-*Result:*
+**Result**
 
 * Inline image:
 	![Image Description](./images/html5-logo-icon.png)	
@@ -68,35 +68,35 @@ It is important to note that the images are inline elements, and adding them onl
 
 ## Nesting Tables
 
-Nesting a table can be achieved by adding indentation to all table rows.
+To nest a table, add indentation to all table rows.
 
 ---
 
 ##### Example 4: Nesting a table
 
-	1. List item with table
+	1. A list item with a table
 
 		|Title|Title|
 		|-----|-----|
 		|cell |cell |
 	
-	1. Second list item
+	1. A second list item
 
-*Result:*
+**Result**
 
-1. List item with table
+1. A list item with a table
 
 	|Title|Title|
 	|-----|-----|
 	|cell |cell |
 	
-1. Second list item
+1. A second list item
 
 ---
 
 ## Nesting Code Snippets 
 
-The [custom code snippets](./Markdown-Syntax#code-snippets) cannot be nested inside a list item, however, the native MarkDown ones—can.
+The [custom code snippets](./Markdown-Syntax#code-snippets) cannot be nested inside a list item. However, the native MarkDown ones can.
 
 > It is important to always add a fake title that hints what is the code in the code snippet. 
 
@@ -104,7 +104,7 @@ The [custom code snippets](./Markdown-Syntax#code-snippets) cannot be nested ins
 
 ##### Example 5: Nesting code snippets
 
-	1. List item with code snippet
+	1. A list item with a code snippet
 
 		**ASP.NET**
 		    
@@ -113,9 +113,9 @@ The [custom code snippets](./Markdown-Syntax#code-snippets) cannot be nested ins
 
 	1. Second list item
 
-*Result:*
+**Result**
 
-1. List item with code snippet
+1. A list item with a code snippet
 
 	**ASP.NET**
 		
