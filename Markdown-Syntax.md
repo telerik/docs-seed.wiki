@@ -67,7 +67,7 @@ To generate a code snippet, use four backtick quotes followed by the language us
 
 To render code snippets in a tab-strip, list them as plain [code snippets](./Markdown-Syntax#code-snippets), without empty lines between them. An empty line acts as a delimiter that indicates that this is the last code snippet that will be added. 
 
-__Example 5__ shows how to generate code snippets in a tab-strip. 
+The following example shows how to generate code snippets in a tab-strip. 
 
 ##### Example 5: Creating code snippets in a tab-strip
 
@@ -81,7 +81,7 @@ __Example 5__ shows how to generate code snippets in a tab-strip.
 	}
 	````
 
-__Example 6__ shows how the last code snippet will not be added to the tab-strip because of the empty line.
+The following example shows how the last code snippet will not be added to the tab-strip because of the empty line.
 
 ##### Example 6: Using an empty line as a delimiter to create a code snippet outside the tab-strip
 
@@ -117,7 +117,7 @@ The convention is to use values that represent the path to the MD file—for exa
 	---
 
 
-However, sometimes we may have deeply nested articles and, therefore, very long slugs. That is why you may consider an alternative approach for providing shorter slug values, for example, `slug: overview-splitter`. 
+However, sometimes we may have deeply nested articles and, therefore, very long slugs. That is why you may consider an alternative approach for providing shorter slug values, for example, `slug: overview-splitter` or `slug: overview_splitter`. 
 
 Whatever the approach, keep it consistent across the respective product documentation. If you go for the shorter approach to name your slugs, do it for all articles across the product documentation. If you use the path approach, stick to it for each documentation topic within the product documentation. 
 
