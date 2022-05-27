@@ -9,14 +9,14 @@ Basically, to nest an element inside a list item, use indentation.
 ---
 
 	* Unordered list:
-		* Nested unordered list;
+		* Nested unordered list.
 		* Second list item.
 	* Root item.
 	
 **Result**
 
 * Unordered list:
-	* Nested unordered list;
+	* Nested unordered list.
 	* Second list item.
 * Root item.
 
@@ -27,14 +27,14 @@ Basically, to nest an element inside a list item, use indentation.
 ---
 
 	1. Ordered list:
-		1. Nested ordered list;
+		1. Nested ordered list.
 		1. Second list item.
 	1. Root item.
 	
 **Result**
 
 1. Ordered list:
-	1. Nested ordered list;
+	1. Nested ordered list.
 	1. Second list item.
 1. Root item.
 
