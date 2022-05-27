@@ -1,14 +1,4 @@
-Templates can be used in the articles when there is content that is commonly repeated in multiple documents. It ease the support of our documentation. 
-
-Quick navigation:
-
-* [In-article Syntax](#in-article-syntax)
-* [Creating Templates ](#creating-templates )
-* [Using Arguments](#using-arguments)
-* [Reusing Templates](#reusing-templates)
-* [Examples](#examples)
-* [Good Practices](#good-practices)
-
+You can use templates in the articles for commonly repeated content in multiple documents. Templates ease the support of the documentation. 
 
 ## In-article Syntax
 
